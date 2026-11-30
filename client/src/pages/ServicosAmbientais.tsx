@@ -10,6 +10,7 @@ import {
   ClipboardCheck,
   FileSearch,
   FileText,
+  FlaskConical,
   Leaf,
   MapPin,
   PawPrint,
@@ -36,6 +37,23 @@ const staggerContainer = {
 };
 
 const services = [
+  {
+    category: "estudos",
+    icon: FlaskConical,
+    title: "Análise de Solo e Recomendação de Adubação",
+    image: "/images/ambiental-monitoramento-plantio.jpeg",
+    imageAlt: "Avaliação técnica em campo para orientar a adubação de áreas verdes",
+    imagePosition: "center 55%",
+    description:
+      "Avaliamos a fertilidade do solo de jardins, condomínios e áreas verdes corporativas para orientar a adubação, antes do plantio ou durante a manutenção.",
+    highlights: [
+      "Coleta de amostras e envio ao laboratório",
+      "Avaliação em campo e interpretação dos resultados",
+      "Recomendação de adubo e quantidade, quando necessário",
+    ],
+    quoteMessage:
+      "Olá! Gostaria de um orçamento para análise de solo e recomendação de adubação.",
+  },
   {
     category: "estudos",
     icon: FileSearch,
@@ -189,14 +207,16 @@ export default function ServicosAmbientais() {
   useCanonical("/servicos/consultoria-ambiental", {
     title: "Consultoria Ambiental SP: RAP, EIV e Inventário Arbóreo | GR Paisagismo",
     description:
-      "RAP, EIV, caracterização de fauna, inventário arbóreo, vegetação, compensação e monitoramento ambiental, com sede em São Roque e atendimento em todo o Estado de São Paulo.",
+      "RAP, EIV, análise de solo, caracterização de fauna, inventário arbóreo, vegetação, compensação e monitoramento ambiental, com sede em São Roque e atendimento em todo o Estado de São Paulo.",
     image: "/images/ambiental-hero-campo-dap.jpeg",
   });
 
-  const requestQuote = (service?: string) => {
-    const text = service
-      ? `Olá! Gostaria de solicitar uma avaliação para o serviço: ${service}.`
-      : "Olá! Gostaria de conversar sobre um serviço ambiental.";
+  const requestQuote = (service?: string, customMessage?: string) => {
+    const text =
+      customMessage ??
+      (service
+        ? `Olá! Gostaria de solicitar uma avaliação para o serviço: ${service}.`
+        : "Olá! Gostaria de conversar sobre um serviço ambiental.");
     window.open(
       `https://wa.me/5511950583364?text=${encodeURIComponent(text)}`,
       "_blank"
@@ -249,7 +269,7 @@ export default function ServicosAmbientais() {
                 <Button
                   variant="outline"
                   className="mt-auto border-forest/20 text-forest hover:bg-forest hover:text-white"
-                  onClick={() => requestQuote(service.title)}
+                  onClick={() => requestQuote(service.title, service.quoteMessage)}
                 >
                   Consultar este serviço
                 </Button>
