@@ -350,10 +350,80 @@ export default function ServicosAmbientais() {
       <ServiceQuickNav
         activeArea="ambiental"
         sections={[
+          { id: "servicos-destaque", label: "Serviços em Destaque" },
           { id: "estudos-ambientais", label: "Estudos Ambientais" },
           { id: "arborizacao-vegetacao", label: "Arborização e Vegetação" },
         ]}
       />
+
+      <section id="servicos-destaque" className="scroll-mt-44 py-16 bg-cream">
+        <div className="container mx-auto px-4 max-w-5xl">
+          <h2 className="font-display text-2xl md:text-3xl text-forest text-center mb-3">
+            Serviços em destaque
+          </h2>
+          <p className="text-foreground/70 text-center max-w-2xl mx-auto mb-8">
+            Os caminhos mais procurados por quem recebeu uma exigência ou precisa regularizar uma área.
+          </p>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <Link
+              href="/servicos/licenciamento-ambiental-cetesb"
+              className="block rounded-2xl border border-gold/20 bg-white p-7 shadow-sm hover:border-gold/50 hover:shadow-lg transition-all"
+            >
+              <h3 className="font-display text-xl text-forest mb-2">
+                Licenciamento ambiental e regularização na CETESB
+              </h3>
+              <p className="text-foreground/70 text-sm leading-relaxed">
+                Licença prévia, de instalação e de operação, renovação e
+                regularização de atividades.
+              </p>
+            </Link>
+            <Link
+              href="/servicos/autorizacao-corte-supressao-arvores"
+              className="block rounded-2xl border border-gold/20 bg-white p-7 shadow-sm hover:border-gold/50 hover:shadow-lg transition-all"
+            >
+              <h3 className="font-display text-xl text-forest mb-2">
+                Autorização para corte de árvores e inventário arbóreo
+              </h3>
+              <p className="text-foreground/70 text-sm leading-relaxed">
+                Parecer técnico, inventário, supressão e compensação ambiental.
+              </p>
+            </Link>
+            <Link
+              href="/servicos/car-cadastro-ambiental-rural"
+              className="block rounded-2xl border border-gold/20 bg-white p-7 shadow-sm hover:border-gold/50 hover:shadow-lg transition-all"
+            >
+              <h3 className="font-display text-xl text-forest mb-2">
+                CAR: Cadastro Ambiental Rural
+              </h3>
+              <p className="text-foreground/70 text-sm leading-relaxed">
+                Inscrição, retificação e regularização de propriedades rurais.
+              </p>
+            </Link>
+            <Link
+              href="/servicos/rap-relatorio-ambiental-preliminar"
+              className="block rounded-2xl border border-gold/20 bg-white p-7 shadow-sm hover:border-gold/50 hover:shadow-lg transition-all"
+            >
+              <h3 className="font-display text-xl text-forest mb-2">
+                RAP: Relatório Ambiental Preliminar
+              </h3>
+              <p className="text-foreground/70 text-sm leading-relaxed">
+                Estudo ambiental para licenciamento de empreendimentos.
+              </p>
+            </Link>
+            <Link
+              href="/servicos/eiv-estudo-impacto-vizinhanca"
+              className="block rounded-2xl border border-gold/20 bg-white p-7 shadow-sm hover:border-gold/50 hover:shadow-lg transition-all"
+            >
+              <h3 className="font-display text-xl text-forest mb-2">
+                EIV: Estudo de Impacto de Vizinhança
+              </h3>
+              <p className="text-foreground/70 text-sm leading-relaxed">
+                Análise dos efeitos de empreendimentos urbanos no entorno.
+              </p>
+            </Link>
+          </div>
+        </div>
+      </section>
 
       <section id="estudos-ambientais" className="scroll-mt-44 py-24 bg-cream">
         <div className="container mx-auto px-4">
@@ -474,72 +544,6 @@ export default function ServicosAmbientais() {
                 </div>
               </motion.div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="py-16 bg-cream">
-        <div className="container mx-auto px-4 max-w-5xl">
-          <h2 className="font-display text-2xl md:text-3xl text-forest text-center mb-8">
-            Serviços em destaque
-          </h2>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <Link
-              href="/servicos/licenciamento-ambiental-cetesb"
-              className="block rounded-2xl border border-gold/20 bg-white p-7 shadow-sm hover:border-gold/50 hover:shadow-lg transition-all"
-            >
-              <h3 className="font-display text-xl text-forest mb-2">
-                Licenciamento ambiental e regularização na CETESB
-              </h3>
-              <p className="text-foreground/70 text-sm leading-relaxed">
-                Licença prévia, de instalação e de operação, renovação e
-                regularização de atividades.
-              </p>
-            </Link>
-            <Link
-              href="/servicos/autorizacao-corte-supressao-arvores"
-              className="block rounded-2xl border border-gold/20 bg-white p-7 shadow-sm hover:border-gold/50 hover:shadow-lg transition-all"
-            >
-              <h3 className="font-display text-xl text-forest mb-2">
-                Autorização para corte de árvores e inventário arbóreo
-              </h3>
-              <p className="text-foreground/70 text-sm leading-relaxed">
-                Parecer técnico, inventário, supressão e compensação ambiental.
-              </p>
-            </Link>
-            <Link
-              href="/servicos/car-cadastro-ambiental-rural"
-              className="block rounded-2xl border border-gold/20 bg-white p-7 shadow-sm hover:border-gold/50 hover:shadow-lg transition-all"
-            >
-              <h3 className="font-display text-xl text-forest mb-2">
-                CAR: Cadastro Ambiental Rural
-              </h3>
-              <p className="text-foreground/70 text-sm leading-relaxed">
-                Inscrição, retificação e regularização de propriedades rurais.
-              </p>
-            </Link>
-            <Link
-              href="/servicos/rap-relatorio-ambiental-preliminar"
-              className="block rounded-2xl border border-gold/20 bg-white p-7 shadow-sm hover:border-gold/50 hover:shadow-lg transition-all"
-            >
-              <h3 className="font-display text-xl text-forest mb-2">
-                RAP: Relatório Ambiental Preliminar
-              </h3>
-              <p className="text-foreground/70 text-sm leading-relaxed">
-                Estudo ambiental para licenciamento de empreendimentos.
-              </p>
-            </Link>
-            <Link
-              href="/servicos/eiv-estudo-impacto-vizinhanca"
-              className="block rounded-2xl border border-gold/20 bg-white p-7 shadow-sm hover:border-gold/50 hover:shadow-lg transition-all"
-            >
-              <h3 className="font-display text-xl text-forest mb-2">
-                EIV: Estudo de Impacto de Vizinhança
-              </h3>
-              <p className="text-foreground/70 text-sm leading-relaxed">
-                Análise dos efeitos de empreendimentos urbanos no entorno.
-              </p>
-            </Link>
           </div>
         </div>
       </section>

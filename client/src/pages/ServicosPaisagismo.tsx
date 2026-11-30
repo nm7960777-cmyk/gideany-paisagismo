@@ -8,6 +8,7 @@ import {
   CheckCircle,
   ChevronDown,
   Droplets,
+  FlaskConical,
   Leaf,
   Lightbulb,
   MessageCircle,
@@ -57,6 +58,20 @@ const services = [
       "Recomendações técnicas personalizadas",
       "Direcionamento para as próximas etapas",
     ],
+  },
+  {
+    category: "planejamento",
+    icon: FlaskConical,
+    title: "Análise de Solo e Recomendação de Adubação",
+    description:
+      "Avaliamos a fertilidade do solo para orientar a adubação de jardins e áreas verdes, tanto antes do plantio quanto na manutenção.",
+    highlights: [
+      "Coleta de amostras e envio ao laboratório",
+      "Avaliação em campo e interpretação dos resultados",
+      "Recomendação de adubo e quantidade, quando necessário",
+    ],
+    quoteMessage:
+      "Olá! Gostaria de um orçamento para análise de solo e recomendação de adubação.",
   },
   {
     category: "implantacao",
@@ -126,14 +141,16 @@ export default function ServicosPaisagismo() {
   useCanonical("/servicos/paisagismo", {
     title: "Serviços Paisagísticos | GR Paisagismo & Consultoria Ambiental",
     description:
-      "Projetos paisagísticos, plantio, implantação, jardins verticais, irrigação, iluminação e manutenção, com sede em São Roque e atendimento em todo o Estado de São Paulo.",
+      "Projetos paisagísticos, plantio, implantação, jardins verticais, irrigação, iluminação, análise de solo e manutenção, com sede em São Roque e atendimento em todo o Estado de São Paulo.",
     image: "/images/novo-jardim-tropical.jpg",
   });
 
-  const requestQuote = (service?: string) => {
-    const message = service
-      ? `Olá! Gostaria de solicitar uma avaliação para: ${service}.`
-      : "Olá! Gostaria de conversar sobre um serviço de paisagismo.";
+  const requestQuote = (service?: string, customMessage?: string) => {
+    const message =
+      customMessage ??
+      (service
+        ? `Olá! Gostaria de solicitar uma avaliação para: ${service}.`
+        : "Olá! Gostaria de conversar sobre um serviço de paisagismo.");
     window.open(
       `https://wa.me/5511950583364?text=${encodeURIComponent(message)}`,
       "_blank"
@@ -184,7 +201,7 @@ export default function ServicosPaisagismo() {
                 <Button
                   variant="outline"
                   className="border-forest/20 text-forest hover:bg-forest hover:text-white"
-                  onClick={() => requestQuote(service.title)}
+                  onClick={() => requestQuote(service.title, service.quoteMessage)}
                 >
                   Consultar este serviço
                 </Button>

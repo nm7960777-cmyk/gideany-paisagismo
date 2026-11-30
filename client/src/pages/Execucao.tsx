@@ -170,7 +170,12 @@ export default function Execucao() {
                 size="lg"
                 className="bg-gold hover:bg-gold/90 text-forest font-semibold px-8"
                 onClick={() =>
-                  window.open("https://wa.me/5511950583364", "_blank")
+                  window.open(
+                    `https://wa.me/5511950583364?text=${encodeURIComponent(
+                      "Olá! Gostaria de solicitar um orçamento para plantio e implantação de jardim."
+                    )}`,
+                    "_blank"
+                  )
                 }
               >
                 <Phone className="w-5 h-5 mr-2" />
@@ -340,7 +345,12 @@ export default function Execucao() {
               size="lg"
               className="bg-forest hover:bg-forest/90 text-white font-semibold px-8"
               onClick={() =>
-                window.open("https://wa.me/5511950583364", "_blank")
+                window.open(
+                    `https://wa.me/5511950583364?text=${encodeURIComponent(
+                      "Olá! Gostaria de solicitar um orçamento para plantio e implantação de jardim."
+                    )}`,
+                    "_blank"
+                  )
               }
             >
               <Phone className="w-5 h-5 mr-2" />
@@ -370,7 +380,12 @@ export default function Execucao() {
                 size="lg"
                 className="bg-gold hover:bg-gold/90 text-forest font-semibold px-8"
                 onClick={() =>
-                  window.open("https://wa.me/5511950583364", "_blank")
+                  window.open(
+                    `https://wa.me/5511950583364?text=${encodeURIComponent(
+                      "Olá! Gostaria de solicitar um orçamento para plantio e implantação de jardim."
+                    )}`,
+                    "_blank"
+                  )
                 }
               >
                 <Phone className="w-5 h-5 mr-2" />

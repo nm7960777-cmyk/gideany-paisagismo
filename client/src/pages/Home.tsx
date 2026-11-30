@@ -76,12 +76,15 @@ const serviceLabels: Record<string, string> = {
   projeto: "Projeto paisagístico",
   execucao: "Plantio e implantação",
   manutencao: "Manutenção de jardins",
+  "analise-solo": "Análise de solo e recomendação de adubação",
   consultoria: "Consultoria ambiental",
+  cetesb: "Licenciamento ambiental e regularização na CETESB",
+  car: "CAR — Cadastro Ambiental Rural",
   rap: "RAP — Relatório Ambiental Preliminar",
   eiv: "EIV — Estudo de Impacto de Vizinhança",
   "inventario-arboreo": "Inventário ou levantamento arbóreo",
   vegetacao: "Caracterização de vegetação",
-  supressao: "Parecer para manejo ou supressão de árvores",
+  supressao: "Parecer para manejo ou supressão de árvores (corte de árvores)",
   compensacao: "Plano de compensação arbórea ou vegetal",
   monitoramento: "Monitoramento de plantio — TCRA/TCA",
   fauna: "Caracterização de fauna para licenciamento",
@@ -139,7 +142,7 @@ export default function Home() {
       icon: Leaf,
       title: "Serviços Paisagísticos",
       description:
-        "Projetos, plantio e implantação, manutenção, jardins verticais, irrigação e iluminação para áreas residenciais e comerciais.",
+        "Projetos, plantio e implantação, manutenção, jardins verticais, irrigação, iluminação e análise de solo para áreas residenciais e comerciais.",
       link: "/servicos/paisagismo",
     },
     {
@@ -1013,14 +1016,23 @@ export default function Home() {
                           <SelectItem value="manutencao">
                             Manutenção de Jardim
                           </SelectItem>
+                          <SelectItem value="analise-solo">
+                            Análise de Solo e Recomendação de Adubação
+                          </SelectItem>
                           <SelectItem value="consultoria">
                             Consultoria Ambiental
+                          </SelectItem>
+                          <SelectItem value="cetesb">
+                            Licenciamento Ambiental (CETESB)
+                          </SelectItem>
+                          <SelectItem value="car">
+                            CAR — Cadastro Ambiental Rural
                           </SelectItem>
                           <SelectItem value="rap">RAP — Relatório Ambiental Preliminar</SelectItem>
                           <SelectItem value="eiv">EIV — Estudo de Impacto de Vizinhança</SelectItem>
                           <SelectItem value="inventario-arboreo">Inventário ou Levantamento Arbóreo</SelectItem>
                           <SelectItem value="vegetacao">Caracterização de Vegetação</SelectItem>
-                          <SelectItem value="supressao">Parecer para Manejo ou Supressão de Árvores</SelectItem>
+                          <SelectItem value="supressao">Parecer para Manejo ou Supressão de Árvores (corte de árvores)</SelectItem>
                           <SelectItem value="compensacao">Plano de Compensação Arbórea ou Vegetal</SelectItem>
                           <SelectItem value="monitoramento">Monitoramento TCRA/TCA</SelectItem>
                           <SelectItem value="fauna">Caracterização de Fauna</SelectItem>

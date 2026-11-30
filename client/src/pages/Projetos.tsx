@@ -176,7 +176,12 @@ export default function Projetos() {
                 size="lg"
                 className="bg-gold hover:bg-gold/90 text-forest font-semibold px-8"
                 onClick={() =>
-                  window.open("https://wa.me/5511950583364", "_blank")
+                  window.open(
+                    `https://wa.me/5511950583364?text=${encodeURIComponent(
+                      "Olá! Gostaria de solicitar um orçamento para um projeto de paisagismo."
+                    )}`,
+                    "_blank"
+                  )
                 }
               >
                 <Phone className="w-5 h-5 mr-2" />
@@ -354,7 +359,12 @@ export default function Projetos() {
                 size="lg"
                 className="bg-gold hover:bg-gold/90 text-forest font-semibold px-8"
                 onClick={() =>
-                  window.open("https://wa.me/5511950583364", "_blank")
+                  window.open(
+                    `https://wa.me/5511950583364?text=${encodeURIComponent(
+                      "Olá! Gostaria de solicitar um orçamento para um projeto de paisagismo."
+                    )}`,
+                    "_blank"
+                  )
                 }
               >
                 <Phone className="w-5 h-5 mr-2" />
